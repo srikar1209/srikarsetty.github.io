@@ -20,6 +20,15 @@ a{color:var(--accent)}a:hover{color:var(--text)}
 .nav a{padding:.5rem .95rem;border-radius:999px;font-size:.82rem;font-weight:500;color:var(--muted);text-decoration:none;white-space:nowrap;transition:background .2s,color .2s}
 .nav a:hover{color:var(--text)}.nav a.active{background:var(--text);color:var(--ink)}
 .nav .logo{padding:0;display:grid;place-items:center;margin-right:.2rem}.nav .logo svg{display:block}
+.nav-toggle{display:none}
+@media(max-width:720px){
+.nav{flex-wrap:wrap;width:calc(100vw - 1.5rem);overflow:visible;border-radius:27px;background:rgba(255,255,255,.96)}
+.nav-toggle{display:flex;align-items:center;gap:.6rem;margin-left:auto;padding:.7rem 1rem;border:0;background:none;color:var(--text);font-family:inherit;font-size:.9rem;font-weight:600;cursor:pointer;border-radius:999px}
+.nav-toggle i{position:relative;width:16px;height:10px}.nav-toggle i::before,.nav-toggle i::after{content:"";position:absolute;left:0;width:100%;height:2px;border-radius:2px;background:currentColor;transition:transform .2s,top .2s}.nav-toggle i::before{top:0}.nav-toggle i::after{top:8px}
+.nav.open .nav-toggle i::before{top:4px;transform:rotate(45deg)}.nav.open .nav-toggle i::after{top:4px;transform:rotate(-45deg)}
+.nav a:not(.logo){display:none;width:100%;padding:.85rem 1rem;font-size:1rem;color:var(--text)}
+.nav.open a:not(.logo){display:block}.nav a.active:not(.logo){color:var(--ink)}
+}
 .hero{min-height:100vh;padding:8rem var(--pad) 4rem;display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(2rem,6vw,6rem);align-items:center;position:relative}
 .hero::before{content:"";position:absolute;width:60vw;height:60vw;max-width:900px;max-height:900px;left:-15vw;top:-20vw;background:radial-gradient(circle,oklch(38% 0.09 258/.07),transparent 60%);pointer-events:none}
 .status{display:inline-flex;align-items:center;gap:.6rem;padding:.45rem .95rem;border:1px solid var(--border);border-radius:999px;font-family:var(--mono);font-size:.74rem;color:var(--muted);position:relative}
@@ -283,7 +292,7 @@ footer{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;paddin
 </head>
 <body>
 <div id="scroll-progress"></div>
-<nav class="nav"><a class="logo" href="#hero" aria-label="Srikar Setty, home"><svg viewBox="0 0 100 100" width="38" height="38" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#f6f4ef"></circle><circle cx="50" cy="50" r="46" fill="none" stroke="#a8772a" stroke-width="2.5"></circle><circle cx="50" cy="50" r="40" fill="none" stroke="#a8772a" stroke-width="1"></circle><text x="50" y="64" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="40" letter-spacing="-1" fill="#1f3361">SS</text></svg></a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#personal">Personal</a><a href="#contact">Contact</a></nav>
+<nav class="nav"><a class="logo" href="#hero" aria-label="Srikar Setty, home"><svg viewBox="0 0 100 100" width="38" height="38" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#f6f4ef"></circle><circle cx="50" cy="50" r="46" fill="none" stroke="#a8772a" stroke-width="2.5"></circle><circle cx="50" cy="50" r="40" fill="none" stroke="#a8772a" stroke-width="1"></circle><text x="50" y="64" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="40" letter-spacing="-1" fill="#1f3361">SS</text></svg></a><button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu"><span>Menu</span><i></i></button><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#personal">Personal</a><a href="#contact">Contact</a></nav>
 
 <section id="hero" class="hero" data-screen-label="Hero">
 <div>
@@ -355,7 +364,7 @@ footer{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;paddin
 <div class="sec-head"><div><div class="eyebrow">05 · Education</div><h2>Where I<br><em>learned.</em></h2></div></div>
 <div class="egrid">
 <article class="ec hl reveal"><span class="ec-when">Sep 2025 – May 2027 · Amherst, MA</span><h3>University of Massachusetts Amherst</h3><div class="ec-deg">MS in Data Analytics &amp; Computational Social Science</div><div class="ec-badges"><span class="gpa">GPA 3.9</span><span>Machine Learning</span><span>Predictive Analytics</span><span>Quantitative Methods</span><span>Big Data Programming</span><span>Causal Inference</span></div></article>
-<article class="ec reveal"><span class="ec-when">Aug 2021 – Jun 2025 · Hyderabad, India</span><h3>Mahindra University</h3><div class="ec-deg">Bachelor of Technology in Computer Science</div><div class="ec-badges"><span class="gpa">GPA 3.1</span><span>Calculus</span><span>Linear Algebra</span><span>Data Structures &amp; Algorithms</span><span>Natural Language Processing</span><span>Deep Learning</span></div></article>
+<article class="ec reveal"><span class="ec-when">Aug 2021 – Jun 2025 · Hyderabad, India</span><h3>Mahindra University</h3><div class="ec-deg">Bachelor of Technology in Computer Science</div><div class="ec-badges"><span>Linear Algebra</span><span>Data Structures &amp; Algorithms</span><span>Natural Language Processing</span><span>Deep Learning</span></div></article>
 </div>
 </section>
 
@@ -372,7 +381,7 @@ footer{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;paddin
 <div class="cta"><a class="btn btn-primary" id="copy-email" href="mailto:srikarsetty003@gmail.com" onclick="copyEmail()">srikarsetty003@gmail.com</a><a class="btn" href="https://www.linkedin.com/in/srikarsetty/">LinkedIn ↗</a><a class="btn" href="https://github.com/srikar1209" target="_blank"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.44 9.8 8.21 11.39.6.1.82-.26.82-.58v-2.23c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5.99.1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.69.83.57A12 12 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg> GitHub</a></div>
 </section>
 
-<footer><span>© 2026 Srikar Setty</span><span>Amherst, MA</span></footer>
+<footer><span>© <span id="year">2027</span> Srikar Setty</span><span>Amherst, MA</span></footer>
 
 <div id="project-modal-overlay"><div id="project-modal-box"><div id="project-modal-bar"><span id="project-modal-label">Project</span><button id="project-modal-close" onclick="closeProjectModal()" title="Close">×</button></div><div id="project-modal-content"></div></div></div>
 
@@ -408,7 +417,7 @@ footer{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;paddin
         
         <div class="gl-more">Want the details? Open any section below.</div><details class="pacc"><summary><span>How It Works</span><i></i></summary><div class="pacc-body"><div class="proj-pipeline"><div class="proj-pipeline-step"><div class="proj-step-num">01</div><div><div class="proj-step-title">Many Scanners, One Model</div><div class="proj-step-desc">Merged seven public datasets with different labels into one list of 20 classes. The loss knows what each dataset labels, so an unmarked phone does not count as a mistake. Splits are checked for leaks: the public split of one dataset had 3,133 bags in both training and test, so I split it again by bag.</div></div></div><div class="proj-pipeline-step"><div class="proj-step-num">02</div><div><div class="proj-step-title">Synthetic Augmentation</div><div class="proj-step-desc">X-rays pass through stacked objects, so pasted threats are multiplied into the bag, not laid on top. With 50 real images per class, recall on guns and bullets rose from 54% to 60%. I also tested two diffusion models: a small one built from scratch, and Stable Diffusion with LoRA and ControlNet. Both did worse than the physics method, so the final system does not use them.</div></div></div><div class="proj-pipeline-step"><div class="proj-step-num">03</div><div><div class="proj-step-title">Open-Vocabulary Detection</div><div class="proj-step-desc">Tested OWLv2 on batons and handcuffs with words only, no training. It had the item in its top five boxes 82% and 93% of the time.</div></div></div><div class="proj-pipeline-step"><div class="proj-step-num">04</div><div><div class="proj-step-title">Calibrated Triage &amp; Serving</div><div class="proj-step-desc">Calibrated scores, three looks at each bag, a warning for unknown scanners, and heat maps that show why. Runs on ONNX in about 0.6 seconds per bag on 2 CPU cores, through FastAPI or Gradio. A small version runs fully in the browser.</div></div></div></div></div></details>
         
-        <details class="pacc"><summary><span>Impact</span><i></i></summary><div class="pacc-body"><div class="proj-metrics"><div class="proj-metric"><div class="proj-metric-num">24→85%</div><div class="proj-metric-label">mAP@50 on Six Scanners</div></div><div class="proj-metric"><div class="proj-metric-num">91,068</div><div class="proj-metric-label">Training Bags</div></div><div class="proj-metric"><div class="proj-metric-num">88%</div><div class="proj-metric-label">Outline Overlap (IoU)</div></div></div><p style="margin-top:1.5rem;">The first version learned from one scanner and averaged 24% mAP@50 over six. This version reaches 85% on the same items, and 90% on all of its classes with three looks. Joining two views of a bag cuts stopped clean bags from 7% to 1%, at 90% of threats found.</p><p style="margin-top:1rem;">Limits: this is a research demo. It clears 0.9% of test bags with a threat, and 18% of clean bags still need a person.</p></div></details>
+        <details class="pacc"><summary><span>Impact</span><i></i></summary><div class="pacc-body"><div class="proj-metrics"><div class="proj-metric"><div class="proj-metric-num">24→85%</div><div class="proj-metric-label">mAP@50 on Six Scanners</div></div><div class="proj-metric"><div class="proj-metric-num">91,068</div><div class="proj-metric-label">Training Bags</div></div><div class="proj-metric"><div class="proj-metric-num">88%</div><div class="proj-metric-label">Outline Overlap (IoU)</div></div></div><p style="margin-top:1.5rem;">The first version learned from one scanner and averaged 24% mAP@50 over six. This version reaches 85% on the same items, and 90% on all of its classes with three looks. When 90% of threat bags are caught, joining two views of a bag stops only 0.9% of clean bags. One view alone stops 1.3% or 12%, depending on the view.</p><p style="margin-top:1rem;">Limits: this is a research demo. It clears 0.9% of test bags with a threat, and 18% of clean bags still need a person.</p></div></details>
         
         <div class="proj-links" style="margin-top:1.5rem"><a class="proj-github-link" href="https://github.com/srikar1209/xray-threat-detection" target="_blank"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"></path></svg> View on GitHub</a><a class="proj-github-link" href="https://srikar1209.github.io/xray-threat-detection/" target="_blank">↗ Try it</a></div>
       </div>
@@ -490,16 +499,30 @@ QUERY_SITE   ─► back to the site to fix</pre></div></details>
   <script>
 const projMap={};
 function openProjectModal(href,title){const id=projMap[href]||href.replace('#','');const s=document.getElementById(id);const c=document.getElementById('project-modal-content');c.innerHTML=s?s.innerHTML:'<div style="padding:3rem;color:var(--muted)">Project not found.</div>';document.getElementById('project-modal-label').textContent=title;document.getElementById('project-modal-overlay').classList.add('open');document.body.style.overflow='hidden';c.scrollTop=0;}
-function closeProjectModal(){document.getElementById('project-modal-overlay').classList.remove('open');document.getElementById('project-modal-content').innerHTML='';document.body.style.overflow='';}
+function hideProjectModal(){document.getElementById('project-modal-overlay').classList.remove('open');document.getElementById('project-modal-content').innerHTML='';document.body.style.overflow='';}
+/* Each project has its own link, for example srikarsetty.us/#proj-effectcast */
+let openedByClick=false;
+const cardFor=h=>h.startsWith('#proj-')?document.querySelector('.project-card[href="'+CSS.escape(h).replace('\\#','#')+'"]'):null;
+function showCard(card){openProjectModal(card.getAttribute('href'),card.querySelector('.project-title').textContent);}
+function closeProjectModal(){if(!document.getElementById('project-modal-overlay').classList.contains('open'))return;hideProjectModal();if(!cardFor(location.hash))return;if(openedByClick){openedByClick=false;history.back();}else history.replaceState(null,'',location.pathname+location.search);}
+window.addEventListener('popstate',()=>{const c=cardFor(location.hash);if(c)showCard(c);else{openedByClick=false;hideProjectModal();}});
 document.getElementById('project-modal-overlay').addEventListener('click',function(e){if(e.target===this)closeProjectModal();});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeProjectModal();});
-document.querySelectorAll('.project-card').forEach(card=>card.addEventListener('click',function(e){e.preventDefault();openProjectModal(this.getAttribute('href'),this.querySelector('.project-title').textContent);}));
+document.querySelectorAll('.project-card').forEach(card=>card.addEventListener('click',function(e){if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();history.pushState(null,'',this.getAttribute('href'));openedByClick=true;showCard(this);}));
 document.querySelectorAll('.pc').forEach((el,i)=>{el.classList.add('reveal');el.style.transitionDelay=(i%2*0.1)+'s';});
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target);}}),{threshold:0.08});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-const bar=document.getElementById('scroll-progress'),btt=document.getElementById('back-to-top');
+const bar=document.getElementById('scroll-progress');
 const secs=[...document.querySelectorAll('section[id]')],links=[...document.querySelectorAll('.nav a:not(.logo)')];
-window.addEventListener('scroll',()=>{const y=window.scrollY,t=document.body.scrollHeight-innerHeight;bar.style.width=(y/t*100)+'%';btt.classList.toggle('visible',y>500);let cur='';secs.forEach(s=>{if(y>=s.offsetTop-160)cur=s.id;});links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+cur));},{passive:true});
+window.addEventListener('scroll',()=>{const y=window.scrollY,t=document.body.scrollHeight-innerHeight;bar.style.width=(y/t*100)+'%';let cur='';secs.forEach(s=>{if(y>=s.offsetTop-160)cur=s.id;});links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+cur));},{passive:true});
+document.getElementById('year').textContent=new Date().getFullYear();
+const nav=document.querySelector('.nav'),navBtn=document.querySelector('.nav-toggle');
+function setMenu(o){nav.classList.toggle('open',o);navBtn.setAttribute('aria-expanded',o);}
+navBtn.addEventListener('click',()=>setMenu(!nav.classList.contains('open')));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
+document.addEventListener('click',e=>{if(!nav.contains(e.target))setMenu(false);});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false);});
+const shared=cardFor(location.hash);if(shared){document.getElementById('projects').scrollIntoView({behavior:'instant'});showCard(shared);}
 function copyEmail(){const b=document.getElementById('copy-email');if(navigator.clipboard){navigator.clipboard.writeText('srikarsetty003@gmail.com').then(()=>{const p=b.textContent;b.classList.add('copied');b.textContent='Copied!';setTimeout(()=>{b.textContent=p;b.classList.remove('copied');},2000);}).catch(()=>{});}}
 </script>
 </body>
