@@ -305,6 +305,8 @@ code { font: .92em ui-monospace, Menlo, Consolas, monospace; }
   .gl-rows dd + dt { margin-top: 12px; }
   .proj-metrics { gap: 14px; }
   .proj-metric-label { font-size: .92rem; }
+  .proj-compare-table { font-size: .9rem; }
+  .proj-compare-table th, .proj-compare-table td { padding-right: 9px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
