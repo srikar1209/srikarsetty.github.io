@@ -4,11 +4,11 @@
 
   /* ---------- roles: one link per role, for example srikarsetty.us/?role=data-analyst ---------- */
   const ROLES = {
-    'data-scientist': { as: 'a data scientist', fit: 'Why I fit a data scientist role', dots: 'forecast', order: ['effectcast', 'sim2find', 'xray', 'clinical', 'medbot'] },
-    'data-analyst': { as: 'a data analyst', fit: 'Why I fit a data analyst role', dots: 'sites', order: ['effectcast', 'clinical', 'sim2find', 'xray', 'medbot'] },
-    'ml-engineer': { as: 'an ML or AI engineer', fit: 'Why I fit an ML or AI engineer role', dots: 'scissors', order: ['xray', 'clinical', 'medbot', 'effectcast', 'sim2find'] },
-    'data-engineer': { as: 'a data engineer', fit: 'Why I fit a data engineer role', dots: 'records', order: ['clinical', 'xray', 'effectcast', 'medbot', 'sim2find'] },
-    'researcher': { as: 'a researcher', fit: 'Why I fit a research role', dots: 'walk', order: ['sim2find', 'effectcast', 'xray', 'medbot', 'clinical'] }
+    'data-scientist': { as: 'a data scientist', fit: 'Why I fit a data scientist role', dots: 'forecast', order: ['effectcast', 'rides', 'sim2find', 'xray', 'clinical', 'medbot'] },
+    'data-analyst': { as: 'a data analyst', fit: 'Why I fit a data analyst role', dots: 'sites', order: ['rides', 'effectcast', 'clinical', 'sim2find', 'xray', 'medbot'] },
+    'ml-engineer': { as: 'an ML or AI engineer', fit: 'Why I fit an ML or AI engineer role', dots: 'scissors', order: ['xray', 'clinical', 'medbot', 'effectcast', 'rides', 'sim2find'] },
+    'data-engineer': { as: 'a data engineer', fit: 'Why I fit a data engineer role', dots: 'records', order: ['clinical', 'rides', 'xray', 'effectcast', 'medbot', 'sim2find'] },
+    'researcher': { as: 'a researcher', fit: 'Why I fit a research role', dots: 'walk', order: ['sim2find', 'effectcast', 'rides', 'xray', 'medbot', 'clinical'] }
   };
   const SHORT = { ds: 'data-scientist', da: 'data-analyst', analyst: 'data-analyst', ml: 'ml-engineer', ai: 'ml-engineer', 'ai-engineer': 'ml-engineer', de: 'data-engineer', research: 'researcher' };
   const asked = (new URLSearchParams(location.search).get('role') || '').toLowerCase();

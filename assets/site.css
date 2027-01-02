@@ -128,6 +128,11 @@ h3 { font-size: 1.4rem; font-weight: 640; font-stretch: 92%; letter-spacing: -.0
 .proj:first-child .body { align-self: center; }
 .proj:first-child h3 { font-size: clamp(1.7rem, 2.5vw, 2.2rem); font-stretch: 86%; font-weight: 670; margin-top: 10px; }
 .proj:first-child p { font-size: 1.12rem; }
+/* with an even number of projects, the last one is alone in its row: text goes next to the picture */
+@media (min-width: 641px) {
+  .proj:last-child:nth-child(even) { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(28px, 4vw, 56px); align-items: center; }
+  .proj:last-child:nth-child(even) h3 { margin-top: 0; }
+}
 .best { display: none; align-items: center; gap: 9px; font-weight: 600; color: var(--grey); }
 .best::before { content: ""; width: 12px; height: 12px; border-radius: 50%; background: var(--orange); }
 .proj:first-child .best { display: flex; }

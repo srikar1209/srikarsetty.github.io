@@ -20,7 +20,7 @@
 <meta name="twitter:title" content="Srikar Setty | Data science, analytics and AI">
 <meta name="twitter:image" content="https://srikarsetty.us/og-image.png?v=2">
 <link rel="preload" href="assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=2">
+<link rel="stylesheet" href="assets/site.css?v=3">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Srikar Setty","url":"https://srikarsetty.us/","image":"https://srikarsetty.us/assets/portrait.jpg","affiliation":{"@type":"CollegeOrUniversity","name":"University of Massachusetts Amherst"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Mahindra University"},"sameAs":["https://www.linkedin.com/in/srikarsetty/","https://github.com/srikar1209"]}</script>
 </head>
 <body>
@@ -102,9 +102,9 @@
       <li><a href="#research"><strong>I can explain it too</strong><span>Teaching assistant for DACSS 601, Data Science Fundamentals, at UMass Amherst.</span><br><em>Teaching</em></a></li>
     </ul>
     <ul data-for="data-analyst" hidden>
+      <li><a href="#proj-rides"><strong>62 million trips, one clear plan</strong><span>I found the 20 places and times where riders wait too long most often, and planned how to test a fix.</span><br><em>NYC ride waits</em></a></li>
       <li><a href="#experience"><strong>Reports that refresh 30% faster</strong><span>At MassDEP I moved 30+ SQL queries into Power BI, with DAX and incremental refresh.</span><br><em>Experience</em></a></li>
       <li><a href="#experience"><strong>20% fewer data entry errors</strong><span>At UMass Facilities I set naming and validation rules for 1,000+ work orders, and build the dashboards on top.</span><br><em>Experience</em></a></li>
-      <li><a href="#proj-clinical"><strong>One bad site out of six, found</strong><span>I checked 5,000 trial visits and flagged the one site with unusual liver results.</span><br><em>Clinical trial platform</em></a></li>
     </ul>
     <ul data-for="ml-engineer" hidden>
       <li><a href="#proj-xray"><strong>From 24% to 85% accuracy (mAP@50)</strong><span>One detector for six X-ray scanners. The first version had learned from only one.</span><br><em>X-Ray Threat Detection</em></a></li>
@@ -135,6 +135,14 @@
         <p>Simulated shoppers watch the first 25% of a test, then forecast the final result. It also plans how long the next test should run.</p>
         <p class="num"><b>26% less error</b> than “nothing changes”, on <b>67 real ASOS tests</b></p>
         <p class="go"><a href="#proj-effectcast">Case study</a><a href="https://effectcast.streamlit.app" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/srikar1209/effectcast" target="_blank" rel="noopener">Code</a></p></div>
+      </article>
+      <article class="proj" id="p-rides">
+        <div class="clip"><a class="shot" href="#proj-rides" aria-label="NYC ride waits case study"><img src="assets/rides/card.jpg" alt="Tableau dashboard: a map of New York with the two airports as the biggest and darkest dots, next to a ranking of zones" loading="lazy" width="1120" height="700"></a></div>
+        <div class="body"><p class="best">Closest to this role</p>
+        <h3><a href="#proj-rides">NYC ride waits: where to send drivers first</a></h3>
+        <p>62 million Uber and Lyft trips show where riders wait too long, and why. A Tableau dashboard and a two-page memo show an operations manager where to start.</p>
+        <p class="num"><b>14% of all long waits</b> happen in just <b>3.4% of trips</b></p>
+        <p class="go"><a href="#proj-rides">Case study</a><a href="assets/rides/memo.pdf" target="_blank" rel="noopener">Memo</a><a href="https://github.com/srikar1209/nyc-rides-analytics" target="_blank" rel="noopener">Code</a></p></div>
       </article>
       <article class="proj" id="p-sim2find">
         <div class="clip"><a class="shot" href="#proj-sim2find" aria-label="Sim2Find case study"><video src="assets/clips/sim2find.mp4" poster="assets/clips/sim2find.jpg" muted playsinline preload="none" width="1120" height="700"></video></a></div>
@@ -239,20 +247,22 @@
   <div class="wrap">
     <div class="head"><h2>Tools, and where I used them</h2></div>
     <ul class="tools">
-      <li><b>Python</b><span>All five projects</span></li>
-      <li><b>pandas, NumPy</b><span><a href="#proj-effectcast">EffectCast</a>, <a href="#proj-clinical">Clinical trial data checks</a></span></li>
-      <li><b>SQL</b><span>MassDEP, UMass Facilities</span></li>
+      <li><b>Python</b><span>All six projects</span></li>
+      <li><b>pandas, NumPy</b><span><a href="#proj-effectcast">EffectCast</a>, <a href="#proj-rides">NYC ride waits</a>, <a href="#proj-clinical">Clinical trial data checks</a></span></li>
+      <li><b>SQL</b><span><a href="#proj-rides">NYC ride waits</a>, MassDEP, UMass Facilities</span></li>
+      <li><b>dbt, DuckDB</b><span><a href="#proj-rides">NYC ride waits</a></span></li>
       <li><b>AWS Redshift</b><span>MassDEP</span></li>
       <li><b>Power BI, DAX</b><span>MassDEP, UMass Facilities</span></li>
-      <li><b>scikit-learn, SciPy</b><span><a href="#proj-effectcast">EffectCast</a></span></li>
+      <li><b>Tableau</b><span><a href="#proj-rides">NYC ride waits</a></span></li>
+      <li><b>scikit-learn, SciPy</b><span><a href="#proj-effectcast">EffectCast</a>, <a href="#proj-rides">NYC ride waits</a></span></li>
       <li><b>PyTorch, YOLO, ONNX</b><span><a href="#proj-xray">X-Ray Threat Detection</a></span></li>
       <li><b>LangGraph, MCP, Ollama</b><span><a href="#proj-clinical">Clinical trial data checks</a></span></li>
       <li><b>Hugging Face, LoRA, RAG</b><span><a href="#proj-medbot">MedBot</a></span></li>
       <li><b>Agent-based modeling</b><span><a href="#proj-effectcast">EffectCast</a>, <a href="#proj-sim2find">Sim2Find</a>, misinformation research</span></li>
       <li><b>Streamlit, FastAPI, Gradio</b><span>The apps and demos of my projects</span></li>
-      <li><b>pytest, GitHub Actions</b><span><a href="#proj-effectcast">EffectCast</a></span></li>
+      <li><b>pytest, GitHub Actions</b><span><a href="#proj-effectcast">EffectCast</a>, <a href="#proj-rides">NYC ride waits</a></span></li>
     </ul>
-    <p class="also soft">Also worked with: R, PySpark, PostgreSQL, Snowflake, BigQuery, Kafka, Tableau, LangChain, Mesa.</p>
+    <p class="also soft">Also worked with: R, PySpark, PostgreSQL, Snowflake, BigQuery, Kafka, LangChain, Mesa.</p>
   </div>
 </section>
 
@@ -314,6 +324,20 @@
 <details class="pacc"><summary>Results</summary><div class="pacc-body"><h4>Forecast: 79 results from 67 tests</h4><p>Each method sees only the first 25% of a test. The rules were locked before this check.</p><div class="tablebox"><table class="proj-compare-table"><thead><tr><th>Method</th><th>Average error (points)</th><th>80% range is right</th></tr></thead><tbody><tr><td>Nothing changes</td><td>0.290</td><td>80%</td></tr><tr><td>Best simple method (learn from other tests)</td><td>0.214</td><td>80%</td></tr><tr><td>EffectCast</td><td><strong>0.213</strong></td><td><strong>80%</strong></td></tr></tbody></table></div><p>EffectCast ties the best simple method on average error, with slightly better ranges.</p><figure class="proj-fig"><img src="assets/effectcast/forecast_results.png" alt="Forecast error and range quality of each method" loading="lazy"><figcaption>Forecast error and range quality of each method</figcaption></figure><h4>Planner: each test planned from the other tests</h4><div class="tablebox"><table class="proj-compare-table"><thead><tr><th>Error</th><th>Standard calculator</th><th>Copy past tests</th><th>EffectCast</th></tr></thead><tbody><tr><td>Users over time</td><td>13.0%</td><td><strong>8.1%</strong></td><td>8.3%</td></tr><tr><td>Buy rate over time</td><td>15.8%</td><td>7.6%</td><td><strong>7.5%</strong></td></tr></tbody></table></div></div></details>
 <details class="pacc"><summary>Extra Tools: Headlines</summary><div class="pacc-body"><p>Two extra tools work on headlines. They learned from the Upworthy archive of 32,487 real headline tests, without an LLM.</p><h4>Headline picker (tests with a clear winner)</h4><div class="tablebox"><table class="proj-compare-table"><thead><tr><th>Picked the right winner</th><th>Best simple rule</th><th>Text model</th><th>Text + embeddings</th></tr></thead><tbody><tr><td>Locked test, 6,498 tests</td><td>59.0%</td><td>66.6%</td><td><strong>71.1%</strong></td></tr><tr><td>Final holdout, 1,403 tests</td><td>57.9%</td><td>73.5%</td><td><strong>77.0%</strong></td></tr></tbody></table></div><h4>Bandit (simulation from 2,062 real tests)</h4><div class="tablebox"><table class="proj-compare-table"><thead><tr><th>Method</th><th>Extra clicks</th><th>Kept the best headline</th></tr></thead><tbody><tr><td>Normal A/B test</td><td>0%</td><td>68%</td></tr><tr><td>Test on 30%, then ship</td><td>+13.3%</td><td>54%</td></tr><tr><td>Bandit + picker</td><td><strong>+16.1%</strong></td><td>70%</td></tr></tbody></table></div><figure class="proj-fig"><img src="assets/effectcast/bandit.png" alt="Bandit compared with a normal A/B test" loading="lazy"><figcaption>Bandit compared with a normal A/B test</figcaption></figure></div></details>
 <details class="pacc"><summary>Limitations</summary><div class="pacc-body"><ul class="proj-list"><li>It can’t say how much of an effect will last after novelty is gone. I tested this part and it was barely better than guessing zero, so the app marks it as experimental.</li><li>It learned from one online shop with small effects. The app warns when an effect is unusually big.</li><li>If an effect jumps suddenly, the range is too narrow.</li><li>The bandit result is a simulation, not a live test, and the headline picker only knows news headlines from 2013 to 2015.</li><li>Next step: test it on a company’s own past A/B tests.</li></ul></div></details>
+      </div>
+    </div>
+
+<div id="proj-rides" data-name="NYC ride waits">
+      <div>
+        <h2>NYC Ride Waits: Where to Send Drivers First</h2><div class="proj-links"><a class="btn dark" href="assets/rides/memo.pdf" target="_blank" rel="noopener">Read the memo</a><a class="btn" href="https://github.com/srikar1209/nyc-rides-analytics" target="_blank" rel="noopener">Code on GitHub</a><p class="soft">The memo is two pages, written for an operations manager. The Tableau file is in the repo.</p></div><img class="lead-img" src="assets/rides/dashboard.jpg" alt="Tableau dashboard with a map of waits, a ranking of zones, the worst hours, and pickups against drop-offs" loading="lazy" width="1172" height="963">
+        <div class="proj-meta"><div><div class="proj-meta-label">Type</div><div class="proj-meta-val">Data Analytics</div></div><div><div class="proj-meta-label">Stack</div><div class="proj-meta-val">SQL, dbt, DuckDB, Python, Tableau</div></div><div><div class="proj-meta-label">Data</div><div class="proj-meta-val">62.3 million Uber and Lyft trips</div></div></div>
+      </div>
+      <div><div class="glance"><dl class="gl-rows"><dt>Problem</dt><dd>Some riders wait over 10 minutes for their car. A company can’t send more drivers everywhere, so it has to know where to start.</dd><dt>What I built</dt><dd>A tested data pipeline, a Tableau dashboard and a two-page memo. They name 20 places and times, explain them, and plan a trial.</dd></dl><div class="proj-metrics gl-metrics"><div class="proj-metric"><div class="proj-metric-num">62.3M</div><div class="proj-metric-label">real trips, August to October 2026</div></div><div class="proj-metric"><div class="proj-metric-num">14%</div><div class="proj-metric-label">of all long waits, in 3.4% of trips</div></div><div class="proj-metric"><div class="proj-metric-num">48%</div><div class="proj-metric-label">wait over 10 minutes at LaGuardia, 8 pm to midnight</div></div></div><p class="proj-tech soft">Built with SQL, dbt, DuckDB, Python, pandas, NumPy, scikit-learn, Matplotlib, Tableau, GitHub Actions.</p></div>
+<section><h3>Overview</h3><p>New York publishes every finished Uber and Lyft trip, with the time of the request and the time of the pickup. So we can see how long each rider waited.</p><p>In the whole city, <strong>6.7% of waits are over 10 minutes</strong>. It is getting worse: 4.4% in October 2025, 7.3% in October 2026. But the problem is not everywhere. Three places stand out: the two airports in the evening and at night, six Brooklyn zones on weekday mornings, and four nightlife zones on weekends.</p><p>One trap was hidden in the data. Uber sells a discount for a longer wait, so some riders <strong>chose</strong> to wait. The data has no label for them, but the price shows it. After I took them out, Uber went from 11.8% long waits to 6.6%, about the same as Lyft (7.0%).</p></section>
+<section><h3>Why There</h3><p>A driver becomes free where a trip ends. At LaGuardia from 8 pm to midnight, only 7 trips arrive for every 100 that leave. In the rest of the city it is 96.</p><figure class="proj-fig"><img src="assets/rides/why.png" alt="Pickups and drop-offs by hour at LaGuardia, in six Brooklyn zones and in four nightlife zones. In the chosen hours, drop-offs are below pickups." loading="lazy"><figcaption>Blue: trips that leave. Orange: trips that arrive. Gray: the hours I chose.</figcaption></figure></section>
+<div class="gl-more">More detail</div><details class="pacc"><summary>How It Works</summary><div class="pacc-body"><div class="proj-pipeline"><div class="proj-pipeline-step"><div class="proj-step-num">1</div><div><div class="proj-step-title">Clean</div><div class="proj-step-desc">Five rules remove 2.95% of the trips, for example rides booked ahead. Every removed trip keeps a label with the reason, so nothing disappears without a count.</div></div></div><div class="proj-pipeline-step"><div class="proj-step-num">2</div><div><div class="proj-step-title">Model</div><div class="proj-step-desc">14 dbt models on DuckDB turn raw trips into small tables per zone, day and hour. 41 automatic tests run on GitHub after every change, and a script breaks the data on purpose to see if the tests notice.</div></div></div><div class="proj-pipeline-step"><div class="proj-step-num">3</div><div><div class="proj-step-title">Choose</div><div class="proj-step-desc">A place must be worse than the city on at least 4 of 5 days, so one concert does not count. As a check, I chose again with August and September only. In October, all 20 of those were still worse.</div></div></div><div class="proj-pipeline-step"><div class="proj-step-num">4</div><div><div class="proj-step-title">Explain</div><div class="proj-step-desc">Drop-offs against pickups, then the effect of rain, of sudden demand and of free drivers nearby.</div></div></div><div class="proj-pipeline-step"><div class="proj-step-num">5</div><div><div class="proj-step-title">Plan</div><div class="proj-step-desc">I played the trial 20,000 times on past nights. Four weeks at LaGuardia is long enough to clearly see long waits fall from 48% to about 41%.</div></div></div></div></div></details>
+<details class="pacc"><summary>Results</summary><div class="pacc-body"><h4>Where to send drivers first</h4><div class="tablebox"><table class="proj-compare-table"><thead><tr><th>Where</th><th>When</th><th>Waits over 10 min</th></tr></thead><tbody><tr><td>LaGuardia and JFK</td><td>Every day 4 pm to 12 am, weekdays 12 to 6 am</td><td><strong>31%</strong></td></tr><tr><td>Six Brooklyn zones</td><td>Weekdays 6 to 10 am</td><td><strong>20%</strong></td></tr><tr><td>Four nightlife zones</td><td>Saturday and Sunday 12 to 6 am</td><td><strong>17%</strong></td></tr><tr><td>Whole city</td><td>Always</td><td>6.7%</td></tr></tbody></table></div><figure class="proj-fig"><img src="assets/rides/plan.jpg" alt="Second page of the dashboard: the 20 places with their share of long waits, what to do, and the trend for Uber and Lyft" loading="lazy"><figcaption>The second page of the dashboard: all 20 places, and the trend over two years</figcaption></figure><h4>Did the congestion fee change rides?</h4><p>Since January 2025, these trips pay $1.50 in the Manhattan core. I compared the fee zone with the rest of the city, and with a winter that had no fee. Trips from the zone got <strong>3.9% faster</strong> (95% range 2.2% to 5.5%). The number of trips did not clearly change. For waits, my check with a normal winter failed, so I make no claim.</p><figure class="proj-fig"><img src="assets/rides/fee.png" alt="Speed and number of trips from the fee zone, before and after the fee" loading="lazy"><figcaption>Speed and number of trips from the fee zone</figcaption></figure><h4>Rides one week ahead</h4><p>A forecast for 261 zones and every hour, tested on 13 weeks that the model never saw.</p><div class="tablebox"><table class="proj-compare-table"><thead><tr><th>Method</th><th>Error per hour</th></tr></thead><tbody><tr><td>Copy last week</td><td>15.2%</td></tr><tr><td>Average of the last 8 weeks</td><td>13.2%</td></tr><tr><td>My model</td><td><strong>12.0%</strong></td></tr></tbody></table></div></div></details>
+<details class="pacc"><summary>Limitations</summary><div class="pacc-body"><ul class="proj-list"><li>The data has finished trips only. Riders who gave up are missing, so the real problem may be bigger.</li><li>It does not show free drivers. Drop-offs are only a clue. That is why the memo asks for a trial, not for a big change.</li><li>I find discount riders by their price, so some are missed.</li><li>The forecast does not see sudden jumps. It warned about only 14% of them.</li><li>Next step: run the four-week trial, with real costs for the extra driver pay.</li></ul></div></details>
       </div>
     </div>
 
@@ -388,6 +412,6 @@ QUERY_SITE   ─► back to the site to fix</pre></div></details>
       </div>
     </div>
 </div>
-<script src="assets/site.js?v=1" defer></script>
+<script src="assets/site.js?v=2" defer></script>
 </body>
 </html>
